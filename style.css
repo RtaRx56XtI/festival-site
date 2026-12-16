@@ -1,0 +1,37 @@
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}body{background:#fff;font-family:'IBM Plex Mono',monospace}
+img{display:block;max-width:100%;height:auto}
+main{max-width:1440px;margin:0 auto;overflow:hidden}
+.desk{position:relative}.desk>img{width:100%}
+.spot{position:absolute;display:block;background:none;border:0;cursor:pointer;border-radius:999px}
+.spot:hover{background:rgba(255,255,255,.14);box-shadow:0 0 0 2px #9bb257}
+a:focus-visible,button:focus-visible{outline:3px solid #dea505}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.anchor{position:absolute}
+.mob{display:none}
+dialog{margin:auto;border:2px solid #6f2266;border-radius:16px;padding:24px;max-width:320px;text-align:center}
+dialog::backdrop{background:rgba(0,0,0,.5)}
+dialog button{margin-top:16px;background:#6f2266;color:#fff;border:0;border-radius:999px;padding:12px 32px;font:inherit}
+@media(max-width:700px){
+.desk{display:none}
+.mob{display:flex;flex-direction:column;align-items:center;gap:16px;padding:32px 0}
+.mhead{padding:12px 12px 0;gap:8px}.logo{width:52px}
+.mhead nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;background:#702366;border-radius:24px;padding:8px}
+.mhead nav a{padding:8px 6px}.mhead nav img{height:19px;width:auto}
+.full{width:100%}.card{width:88%;max-width:420px}
+.hero{padding-bottom:0}
+.purple{background:#702366}.lilac{background:#cbafc8}
+.frame{width:90%;border:2px solid #9bb257;border-radius:14px;padding:24px 0;display:flex;flex-direction:column;align-items:center;gap:16px}
+.ticket{position:relative;width:88%;max-width:420px}
+.ticket button{position:absolute;left:9%;right:9%;top:83%;height:11%;background:none;border:0}
+.logos{flex-direction:row;flex-wrap:wrap;justify-content:center;gap:20px 16px}
+.foot{padding:0 0 32px;background:#56174f;gap:28px}
+.row{width:100%;display:flex;justify-content:center}
+.secs{position:relative;width:38%}.secs img{width:100%}.secs a{position:absolute;left:0;right:0}
+.text{width:90%;background:#e6ebd5;border-radius:16px;padding:24px 18px;font-size:14px;line-height:1.6}
+.text p{margin-top:12px}
+h2{font:700 30px 'Cormorant Garamond',serif}
+.prog{width:90%}.prog ul{list-style:none;border-top:1px solid #c99a1e;margin-top:8px}
+.prog li{display:flex;gap:16px;padding:14px 0;border-bottom:1px solid #999;font-size:13px}
+.prog b{color:#4a1d55}
+}
